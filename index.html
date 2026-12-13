@@ -4,36 +4,104 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Letras de La Plata</title>
-
+    <meta name="author" content="Santiago, Sara, Pablo">
+    <meta name="description" content="Biblioteca Letras de La Plata, un lugar para descubrir historias y fomentar la lectura en Cáceres.">
+    <style>
+        footer, header{
+            text-align: center;
+        }
+    </style>
 </head>
 <body>
     <header>
        <img src="fotos/Gemini_Generated_Image_n41c17n41c17n41c.jpeg" alt="biblioteca" width="300">
         <h1>Letras de La Plata</h1>
+        <h2>Un mundo de historias, un lugar para descubrir</h2>
     </header>
     <nav>
         <ul>
             <li><a href="index.html">Inicio</a></li>
-            <li><a href="catalogo.html">Catalogo</a></li>
+            <li><a href="catalogo.html">Catálogo</a></li>
             <li><a href="Eventos.html">Eventos</a></li>
-            <li><a href="nosotros.html">nosotros</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
             <li><a href="socios.html">socios</a></li>
         </ul>
     </nav>
     <main><h2>Biblioteca letras de la plata</h2>
     <figure>
         <img src="fotos/ahmadardity-books-2463779_1280.jpg" alt="biblioteca" width="500" >
-        <figcaption></figcaption>Imagen Biblioteca de Cáceres</figure>
-    <section id="historia"></section>
-        <h3>Un lugar donde cada libro tiene una historia que contar.</h3>
-        <p>La historia de <b>Letras de la Plata</b> comenzó en Cáceres en el año 1998, cuando un pequeño grupo de amantes de la lectura decidió convertir su pasión por los libros en un proyecto para toda la ciudad.
+        <figcaption>Imagen Biblioteca de Cáceres</figcaption></figure>
+    <!--Presentación-->
+    <section>
+        <h3>Bienvenidos a Letras de la Plata</h3>
+        <p>Nuestra historia es un espacio dedicado a fomentar la lectura, el aprendizaje y la cultura. Situada en el corazón de Cáceres, ofrecemos un lugar donde
+        pequeños y mayores pueden descubrir nuevas historias, ampliar sus conocimientos y disfrutar de la literatura.
+
+        </p>
+        <p>Disponemos de una amplia colección de libros, espacios de estudio y actividades culturales para todos los públicos.</p>
+
+    </section>
+    <!--Nuestra historia-->
+        <section id="historia">
+        <h3>Una historia que comenzó en 1998</h3>
+        <p>La historia de <em>Letras de la Plata</em> comenzó en Cáceres en el año 1998, cuando un pequeño grupo de amantes de la lectura decidió convertir su pasión por los libros en un proyecto para toda la ciudad.
         Su idea era sencilla, pero especial: crear un espacio donde cualquier persona pudiera descubrir nuevas historias, aprender, compartir conocimientos y dejar volar su imaginación.
         Lo que comenzó como una pequeña biblioteca familiar, con unas pocas estanterías y cientos de libros cuidadosamente seleccionados, fue creciendo poco a poco gracias al apoyo de los vecinos y de todos aquellos que compartían el amor por la literatura.
-        El nombre *Letras de la Plata* nació como homenaje a la riqueza cultural de Extremadura y a la histórica Vía de la Plata, un camino que durante siglos ha unido personas, culturas e historias. Al igual que aquel camino, nuestra biblioteca quería convertirse en un punto de encuentro para lectores de todas las edades.
+        El nombre <b>Letras de la Plata</b> nació como homenaje a la riqueza cultural de Extremadura y a la histórica Vía de la Plata, un camino que durante siglos ha unido personas, culturas e historias. Al igual que aquel camino, nuestra biblioteca quería convertirse en un punto de encuentro para lectores de todas las edades.
         Con el paso de los años, Letras de la Plata se transformó en mucho más que una biblioteca: un lugar para descubrir autores, participar en actividades culturales y encontrar ese libro capaz de cambiar nuestra forma de ver el mundo.
         <blockquote>Hoy seguimos manteniendo vivo aquel sueño: acercar la lectura a todos y hacer de cada visita el comienzo de una nueva aventura.</blockquote>
-        Porque las mejores historias no terminan en la última página.</p>
-        #Añadido cita pendiente de revisar
+        Porque las mejores historias no terminan en la última página.</blockquote></p>
+
+        
+    </section>
+    <section id="destacados">
+        <h2>Libros destacados</h2>
+        <table border="1">
+            <caption>Libros más destacados de nuestra biblioteca</caption>
+            <tr>
+                <th>Libro</th>
+                <th>Autor</th>
+                <th>ISBN</th>
+                <th>Precio</th>
+
+            </tr>
+            <tr>
+                <th>Don Quijote de la Mancha</th>
+                <td>Miguel de Cervantes</td>
+                <td>978-84-9759-467-0</td>
+                <td>15.95 €</td>
+            </tr>
+            <tr>
+                <th>El principito</th>
+                <td>Antoine de Saint-Exupéry</td>
+                <td>978-84-000-2345-6</td>
+                <td>18 €</td>
+
+            </tr>
+            <tr>
+                <th>Cien años de soledad</th>
+                <td>Gabriel García Márquez</td>
+                <td>978-84-376-0494-7</td>
+                <td>22 €</td>
+            </tr>    
+        </table>
+        
+    </section>
+    <section>
+        <h2>Nuestros servicios</h2>
+
+        <dl>
+            <!--En la etiqueta img se colocara el icono correspondiente al apartado-->
+            <dl><img src="" alt="libro">Préstamo de libros</dl>
+            <dd>Accede a nuestro catálogo y reserva los libros que deseas leer.</dd>
+            
+            
+            <dl><img src="" alt="estudio"> Acceso a internet</dl>
+            <dd>Consulta información y utiliza recursos digitales</dd>
+            <dl><img src="" alt="actividades"> Actividades Culturales</dl>
+            <dd>Participa en talleres, charlas y presentaciones de libros</dd>
+        </dl>
+    </section>
     </main>
     <aside>
         <section>
@@ -52,7 +120,7 @@
             <p><strong>Sábados:</strong> de <time datetime="10:00">10:00</time> a <time datetime="14:00">14:00</time> h.</p>
             <p><strong>Domingos y festivos:</strong> Cerrado.</p>
         </section>
-
+        
         <section>
             <h2>Hazte Socio</h2>
             <p>Saca tu carné gratuito en menos de dos minutos y accede a todo nuestro catálogo.</p>
@@ -66,8 +134,8 @@
 
     <footer>
        <p>&copy;Biblioteca Letras de La Plata <br>
-        Calle Lima, 7,10005  Caceres <br>
-        Telefono: <a href="tel: +34 463798213">463 79 82 13</a> <br>
+        Calle Lima, 7,10005  Cáceres <br>
+        Teléfono: <a href="tel: +34463798213">463 79 82 13</a> <br>
         Correo: <a href="mailto: Letrasplata@biblioteca.es ">Letrasplata@biblioteca.es</a>
        </p>
     </footer>
