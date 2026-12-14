@@ -1,30 +1,85 @@
 <!DOCTYPE html>
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Letras de La Plata</title>
-    <style>
-        footer{
-            text-align: center;
-        }
-    </style>
-</head>
-<body>
-    <header>
-       <img src="fotos/Gemini_Generated_Image_n41c17n41c17n41c.jpeg" alt="biblioteca" width="300">
-        <h1>Letras de La Plata</h1>
-    </header>
-    <nav>
-        <ul>
-            <li><a href="#Inicio">Inicio</a></li>
-            <li><a href="#Catalogo">Catalogo</a></li>
-            <li><a href="#Eventos">Eventos</a></li>
-            <li><a href="#nosotros">nosotros</a></li>
-            <li><a href="#socios">socios</a></li>
-        </ul>
-    </nav>
-        <aside>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Letras de La Plata</title>
+        <style>
+            footer{
+                text-align: center;
+            }
+        </style>
+    </head>
+    <body>
+        <!-- Cabecera común del sitio -->
+        <header>
+            <img src="fotos/Gemini_Generated_Image_n41c17n41c17n41c.jpeg" alt="Logotipo de la biblioteca Letras de La Plata" width="150">
+            <h1>Letras de La Plata</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="catalogo.html">Catalogo</a></li>
+                    <li><a href="Eventos.html">Eventos</a></li>
+                    <li><a href="nosotros.html">nosotros</a></li>
+                    <li><a href="socios.html">socios</a></li>
+                </ul>
+            </nav>
+        </header>
+
+    <!-- Contenido principal de Eventos -->
+    <main>
+        <section>
+            <h2>Agenda Cultural y Próximos Eventos</h2>
+            <p>Participa en nuestras actividades gratuitas abiertas a todos los vecinos y socios de Cáceres.</p>
+
+            <article>
+                <h3>Club de Lectura: Literatura Extremeña Contemporánea</h3>
+                <p><strong>Fecha:</strong> Todos los jueves a las 18:30 h.</p>
+                <p><strong>Lugar:</strong> Sala Polivalente (Primera Planta).</p>
+                <p>Debate abierto sobre autores actuales de la región moderado por nuestro equipo bibliotecario. Entrada libre hasta completar aforo.</p>
+            </article>
+
+            <article>
+                <h3>Cuentacuentos Infantil: Historias de la Vía de la Plata</h3>
+                <p><strong>Fecha:</strong> Sábado 20 de diciembre a las 11:30 h.</p>
+                <p><strong>Edad recomendada:</strong> De 4 a 10 años.</p>
+                <p>Sesión interactiva de narración oral y taller de marcapáginas para los más pequeños de la casa.</p>
+            </article>
+
+            <article>
+                <h3>Taller de Escritura Creativa</h3>
+                <p><strong>Fecha:</strong> Martes 23 de diciembre a las 17:30 h.</p>
+                <p><strong>Plazas:</strong> 15 participantes máximo.</p>
+                <p>Aprende técnicas básicas de construcción de personajes y relatos cortos en un ambiente colaborativo.</p>
+            </article>
+        </section>
+
+        <section>
+            <h2>Cómo inscribirse en los talleres con aforo limitado</h2>
+            <!-- Lista ordenada (<ol>) requerida por la Fase 1 -->
+            <ol>
+                <li>Revisa la fecha y disponibilidad de plazas en el calendario de esta página.</li>
+                <li>Asegúrate de tener tu carné de socio activo (puedes tramitarlo en la sección <a href="socios.html">Socios</a>).</li>
+                <li>Envía un correo a <strong>Letrasplata@biblioteca.es</strong> o acude al mostrador de recepción 48 horas antes del evento.</li>
+                <li>Recibirás la confirmación de tu plaza junto con el material necesario para la sesión.</li>
+            </ol>
+        </section>
+
+        <section>
+            <h2>Dónde se celebran nuestras actividades</h2>
+            <p>Todos nuestros eventos tienen lugar en nuestra sede de Calle Lima, 7 (10005 Cáceres):</p>
+            <!-- Elemento multimedia (<iframe>) requerido por la Fase 1 -->
+            <iframe 
+                src="https://openstreetmap.org" 
+                width="600" 
+                height="350" 
+                title="Mapa de ubicación de la Biblioteca Letras de La Plata en Cáceres">
+            </iframe>
+        </section>
+    </main>
+
+    <!-- Barra lateral común -->
+    <aside>
         <section>
             <h2>Avisos Importantes</h2>
             <ul>
@@ -36,23 +91,18 @@
         </section>
 
         <section>
-         <h2>Horario de Apertura</h2>
-            <p><strong>Lunes a Viernes:</strong> de <time datetime="09:00">09:00</time> a <time datetime="20:00">20:00</time> h.</p>
-            <p><strong>Sábados:</strong> de <time datetime="10:00">10:00</time> a <time datetime="14:00">14:00</time> h.</p>
+            <h2>Horario de Apertura</h2>
+            <p><strong>Lunes a Viernes:</strong> de 09:00 a 20:00 h.</p>
+            <p><strong>Sábados:</strong> de 10:00 a 14:00 h.</p>
             <p><strong>Domingos y festivos:</strong> Cerrado.</p>
         </section>
 
         <section>
             <h2>Hazte Socio</h2>
             <p>Saca tu carné gratuito en menos de dos minutos y accede a todo nuestro catálogo.</p>
-            <p><a href="socios.html">Solicitar ser Socio</a></p>
+            <a href="socios.html">Solicitar ser Socio</a>
         </section>
     </aside>
-
-
-
-
-
     <footer>
        <p>&copy;Biblioteca Letras de La Plata <br>
         Calle Lima, 7,10005  Caceres <br>
